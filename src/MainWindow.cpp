@@ -35,9 +35,6 @@ void MainWindow::setupMenuBar()
     auto* saveFileAction = fileMenu->addAction("保存文件");
     connect(openFileAction, &QAction::triggered, this, &MainWindow::openFile);
     connect(saveFileAction, &QAction::triggered, this, &MainWindow::saveFile);
-
-    auto* editMenu = MenuBar->addMenu("编辑");
-    auto* undoEditAction = editMenu->addAction("撤销");
 }
 
 void MainWindow::setupStatusBar()
